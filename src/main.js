@@ -1,9 +1,9 @@
-import { GameLoop } from './game/GameLoop.js';
-import { TrackBuilder } from './track/TrackBuilder.js';
-import { CarController } from './physics/CarController.js';
-import { SceneManager } from './render/SceneManager.js';
-import { JuiceAndAudio } from './fx/JuiceAndAudio.js';
-import { HudController } from './ui/HudController.js';
+import { GameLoop } from './GameLoop.js';
+import { TrackBuilder } from './TrackBuilder.js';
+import { CarController } from './CarController.js';
+import { SceneManager } from './SceneManager.js';
+import { JuiceAndAudio } from './JuiceAndAudio.js';
+import { HudController } from './HudController.js';
 
 const STORAGE_BEST_LAP_KEY = 'gt7_circuit_craft_best_lap_ms';
 const STORAGE_BEST_SPLITS_KEY = 'gt7_circuit_craft_best_splits';

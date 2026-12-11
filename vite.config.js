@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Gt/',
+  base: '/Apex-gt/',
 });
